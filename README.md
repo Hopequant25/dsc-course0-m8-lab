@@ -22,9 +22,9 @@ This project analyzes aviation accident data to identify patterns and explore fa
 
 ## Project Files
 
-- `Accidents_Cleaned.csv` – Cleaned dataset used for analysis.
-- `Accidents_Cleaning.ipynb` – Notebook containing data cleaning procedures.
-- `Accidents_Data_Analysis.ipynb` – Notebook containing exploratory data analysis and visualizations.
+- "Accidents_Cleaned.csv – Cleaned dataset used for analysis.
+- "Accidents_Cleaning.ipynb"– Notebook containing data cleaning procedures.
+- "Accidents_Data_Analysis.ipynb"– Notebook containing exploratory data analysis and visualizations.
 
 ## Analysis Approach
 
