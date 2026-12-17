@@ -1,6 +1,6 @@
 # Aviation Accident Analysis
-## Project Overview
-This project analyzes aviation accident data to identify patterns and explore factors associated with aircraft accident severity.The analysis focuses on understanding aircraft safety, human injury risks, and differences between smaller and larger aircraft.
+## Assignment Overview
+This assignment analyzes aviation accident data to identify patterns and explore factors associated with aircraft accident severity.The analysis focuses on understanding aircraft safety, human injury risks, and differences between smaller and larger aircraft.
 
 ## Objectives
 - Explore and understand the aviation accident dataset.
@@ -37,4 +37,5 @@ This project analyzes aviation accident data to identify patterns and explore fa
 
 ## Expected Outcome
 
-The project aims to provide data-driven insights into aviation accident patterns and aircraft safety, supporting more informed recommendations.
+This assignment aims to provide data-driven insights into aviation accident patterns and aircraft safety, supporting more informed recommendations.
+I this assignment has refrences reasearch also from The aviation industry
