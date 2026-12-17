@@ -21,10 +21,12 @@ This assignment analyzes aviation accident data to identify patterns and explore
 - Jupyter Notebook
 
 ## Project Files
-
-- "Accidents_Cleaned.csv – Cleaned dataset used for analysis.
-- "Accidents_Cleaning.ipynb"– Notebook containing data cleaning procedures.
-- "Accidents_Data_Analysis.ipynb"– Notebook containing exploratory data analysis and visualizations.
+- data/
+- "Aviation_Accidents_Cleaned.csv – Cleaned dataset used for analysis.
+- "Aviation_Accidents_Cleaning.ipynb"– Notebook containing data cleaning procedures.
+- "Aviation_Accidents_Data_Analysis.ipynb"– Notebook containing exploratory data analysis and visualizations.
+- "License"
+- "Readme.md"
 
 ## Analysis Approach
 
